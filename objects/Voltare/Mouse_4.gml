@@ -1,0 +1,1 @@
+global.tela_atual = global.telas_jogo[0];
